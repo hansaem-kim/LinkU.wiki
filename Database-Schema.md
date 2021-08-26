@@ -9,3 +9,12 @@
 |    `last_name`    |   string  |     not null, indexed     |
 |    `created_at`   |  datetime |          not null         |
 |    `updated_at`   |  datetime |          not null         |
+
+### `posts`
+|   Column Name   | Data Type |          Details          |
+|:---------------:|:---------:|:-------------------------:|
+|        `id`       |  integer  |      not null, primary key     |
+|      `body`       |   string  |            not null            |
+|     `user_id`     |   string  | not null, indexed, foreign key |
+|    `created_at`   |  datetime |             not null           |
+|    `updated_at`   |  datetime |             not null           |
