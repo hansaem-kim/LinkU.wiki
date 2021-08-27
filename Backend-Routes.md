@@ -18,3 +18,9 @@
 * `POST /api/posts` - creates a new post
 * `PATCH /api/posts/:id` - edits a post
 * `DELETE /api/posts/:id` - deletes a post
+
+### `comments`
+* `GET /api/comments` - returns relevant comments
+* `POST /api/comments` - creates a new comment
+* `PATCH /api/comments/:id` - edits a comment
+* `DELETE /api/comments/:id` - deletes a comment
