@@ -11,3 +11,10 @@
 ### `session`
 * `POST /api/session` - log-in a user
 * `DELETE /api/session` - log-out a user
+
+### `posts`
+* `GET /api/posts` - returns relevant posts
+* `GET /api/posts/:id` - returns the post
+* `POST /api/posts` - creates a new post
+* `PATCH /api/posts/:id` - edits a post
+* `DELETE /api/posts/:id` - deletes a post
