@@ -24,3 +24,7 @@
 * `POST /api/comments` - creates a new comment
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
+
+### `likes`
+* `POST /api/likes` - likes a post
+* `DELETE /api/likes` - unlikes a post
