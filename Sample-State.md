@@ -1,17 +1,19 @@
+```
 {
     entities: {
+
         users: {
             1: {
                 id: 1,
                 email: 'hansaem_kim@hotmail.com',
                 first_name: 'Hansaem',
-                last_name: 'Kim',
+                last_name: 'Kim'
             },
             2: {
                 id: 2,
                 email: 'francis_chan@gmail.com',
                 first_name: 'Francis',
-                last_name: 'Chan',
+                last_name: 'Chan'
             },
         },
 
@@ -72,3 +74,4 @@
         currentUser: 11
     }
 }
+```
